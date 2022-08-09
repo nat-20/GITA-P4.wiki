@@ -1,7 +1,5 @@
 # ONOS + P4 TUTORIAL
 
-## Introduction
-
 ## Required software and dependencies
 To start the tutorial, you will need to have some Linux distribution installed, either through a virtual machine (such as virtualbox) or natively. Before starting, check that your system has at least 4 GB of RAM. 
 
@@ -17,9 +15,15 @@ During the process, you will write or modify code in different languages such as
 
 Subsequently, you must clone the following repository:
 
-<code>git clone -b advanced https://github.com/nat-20/GITA-P4.git</code>
+```
+git clone -b advanced https://github.com/nat-20/GITA-P4.git
+```
 
 Once the GITA-P4 repository has been cloned, you can update its contents as follows:
 
-<code>one
-two</code>
+```
+cd GITA-P4
+git pull origin advanced
+```
+
+
