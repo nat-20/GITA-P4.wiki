@@ -26,4 +26,23 @@ cd GITA-P4
 git pull origin advanced
 ```
 
+## Repository structure
 
+## Make commands
+
+| Command | Description |
+| ------------- | ------------- |
+| `make app-build`  | Contenido de la celda  |
+| `make app-reload` | Contenido de la celda  |
+| `make deps` | Contenido de la celda  |
+| `make mn-cli` | Contenido de la celda  |
+| `make mn-log` | Contenido de la celda  |
+| `make netcfg` | Contenido de la celda  |
+| `make onos-cli` | Contenido de la celda  |
+| `make onos-log` | Contenido de la celda  |
+| `make p4-build` | Contenido de la celda  |
+| `make restart` | Contenido de la celda  |
+| `make start` | Contenido de la celda  |
+| `make stop` | Contenido de la celda  |
+| `make flowrule-clean` | Contenido de la celda  |
+| `make clean` | Contenido de la celda  |
