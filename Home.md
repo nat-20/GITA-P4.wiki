@@ -40,7 +40,7 @@ git pull origin advanced
 | `make mn-cli` | Allows access to the Mininet CLI  |
 | `make mn-log` | Allows to check the status of the topology loaded in Mininet (CLI output, log messages)  |
 | `make netcfg` | Push netcfg.json file to ONOS  |
-| `make onos-cli` | Allows access to the ONOS CLI  |
+| `make onos-cli` | Allows access to ONOS CLI  |
 | `make onos-log` | Allows to identify when to send the pipeline compilation, the netcfg.json file and the pending flows within ONOS (CLI output, log messages)  |
 | `make p4-build` | Build the P4 program |
 | `make restart` | Restart the previous topology and the ONOS application  |
