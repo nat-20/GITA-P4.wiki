@@ -19,3 +19,7 @@ Subsequently, you must clone the following repository:
 
 <code>git clone -b advanced https://github.com/nat-20/GITA-P4.git</code>
 
+Once the GITA-P4 repository has been cloned, you can update its contents as follows:
+
+<code>one
+two</code>
