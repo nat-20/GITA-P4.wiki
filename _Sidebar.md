@@ -1,3 +1,3 @@
-Introduction
+* Introduction
 
-Required software and dependencies
+* Required software and dependencies
