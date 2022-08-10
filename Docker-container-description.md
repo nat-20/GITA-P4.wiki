@@ -8,7 +8,7 @@ The architecture of the proposed environment is composed of several Docker conta
 
 * **STRATUM MININET (MN_STRATUM_IMG):** Allow to emulate a Mininet network that uses `stratum_bmv2` as default switch.
 
-* **APACHE MAVEN (MAVEN_IMG):** Tool for managing, comprehension and construction of Java-based software projects.
+* **APACHE MAVEN (MAVEN_IMG):** Tool for the management, comprehension and building of Java-based software projects.
 
 * **PTF tests for ONOS fabric.p4 (PTF_IMG):** Host PTF-based tests for fabric.p4. PTF is a Python-based framework for testing the data plane and fabric.p4 is a v1model-based program (compiles both BMv2 and Tofino) designed to work with Trellis, a set of SDN applications running on top of ONOS.
 
