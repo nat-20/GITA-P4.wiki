@@ -26,8 +26,6 @@ cd GITA-P4
 git pull origin advanced
 ```
 
-## Repository structure
-
 ## Make commands
 
 | Command | Description |
