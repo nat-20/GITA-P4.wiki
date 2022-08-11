@@ -1,10 +1,10 @@
-The architecture of the proposed environment is composed of several Docker containers that interact with each other and are indispensable tools.
+The architecture of the proposed environment is composed of several Docker containers that interact with each other, which are mentioned below:
 
-* **ONOS (ONOS_IMG):** SDN controller used to manage network components and provide APIs to simplify the creation of applications for controlling a network.
+* **ONOS (ONOS_IMG):** SDN controller used to manage network components, which provides APIs to simplify the creation of applications for controlling a network.
 
-* **P4RUNTIME-SH (P4RT_SH_IMG):** Python shell for P4Runtime. P4Runtime is an API that can provide specifications to the control plane for controlling the data plane elements of a device defined by a P4 program.
+* **P4RUNTIME-SH (P4RT_SH_IMG):** Python shell for P4Runtime. P4Runtime is an API that allows to provide specifications to the control plane for controlling the data plane elements of a device defined by a P4 program.
 
-* **P4C (P4C_IMG):** Compiler for the P4 programming language, supports both P4-14 and P4-16 language versions.
+* **P4C (P4C_IMG):** Compiler for the P4 programming language, which supports the two language versions: P4-14 and P4-16.
 
 * **STRATUM MININET (MN_STRATUM_IMG):** Allow to emulate a Mininet network that uses `stratum_bmv2` as default switch.
 
