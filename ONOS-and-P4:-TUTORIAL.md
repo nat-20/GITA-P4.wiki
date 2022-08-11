@@ -1,7 +1,5 @@
 # Introduction
 
-# ONOS + P4 TUTORIAL
-
 ## Required software and dependencies
 To start the tutorial, you will need to have some Linux distribution installed, either through a virtual machine (such as virtualbox) or natively. Before starting, check that your system has at least 4 GB of RAM. 
 
