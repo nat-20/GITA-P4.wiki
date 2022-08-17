@@ -17,7 +17,7 @@ During the process, you will write or modify code in different languages such as
 Subsequently, you must clone the following repository:
 
 ```
-git clone -b advanced https://github.com/nat-20/GITA-P4.git
+git clone https://github.com/nat-20/GITA-P4.git
 ```
 
 Once the GITA-P4 repository has been cloned, you can update its contents as follows:
