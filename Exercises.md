@@ -31,6 +31,5 @@ Another way to check that the topology was successfully created isto use the com
 
 ![](https://github.com/nat-20/GITA-P4/blob/main/images/code2.png)
 
-
-
+> NOTE: Since the p4 program has not been modified, the ping between h1 and h2 is not successful yet.
 
