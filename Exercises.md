@@ -9,7 +9,7 @@ Files that must be modified in this exercise:
 ### Topology and Mininet
 The exercise requires the creation of two links between two devices (H1 - H2) and one switch (SW), the following diagram shows the resulting topology:
 
-FIGURA 1
+![](https://github.com/nat-20/GITA-P4/blob/main/images/topology.PNG)
 
 The first task to perform is to edit the file “topo.py” and the instructions can be found in the file with the comment code _”TO DO”_. 
 
@@ -25,11 +25,11 @@ After the previous step you can check that the topology was created correctly us
 
 At the end of the last command, CLI output is expected to look like the following screenshot, the highlighted line indicates that the topology was successfully created with mininet:
 
-figura 2
+![](https://github.com/nat-20/GITA-P4/blob/main/images/code1.png)
 
 Another way to check that the topology was successfully created isto use the command `make mn-cli` to enter the mininet CLI and use the `net` command to visualize the topology currently running on Mininet. You would expect an CLI output similar to the following screenshot:
 
-figura 3
+![](https://github.com/nat-20/GITA-P4/blob/main/images/code2.png)
 
 
 
