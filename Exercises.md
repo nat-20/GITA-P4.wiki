@@ -10,7 +10,9 @@ Files that must be modified in this exercise:
 The exercise requires the creation of two links between two devices (H1 - H2) and one switch (SW), the following diagram shows the resulting topology:
 
 <center>
+
 ![](https://github.com/nat-20/GITA-P4/blob/main/images/topology.png)
+
 </center>
 
 The first task to perform is to edit the file “topo.py” and the instructions can be found in the file with the comment code _”TO DO”_. 
