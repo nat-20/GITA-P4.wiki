@@ -33,3 +33,14 @@ Another way to check that the topology was successfully created isto use the com
 
 > NOTE: Since the p4 program has not been modified, the ping between h1 and h2 is not successful yet.
 
+### P4 program
+
+For the purpose of this exercise the P4 program is simple and indicates that all traffic coming in on port 1 goes out on port 2 and the same way when the traffic is coming in on port 2 goes out on port 1. 
+
+The performance of the P4 program is based on the action table. In this case, there is simply an instruction that depending on the input and destination parameter has an action. At this point it is not used because there is no “flow” to send or receive, this will be done in the next section of this exercise.
+
+It is necessary to be familiar with the structure of the file that contains the P4 program (main.p4) and how it works, the following figure shows graphically the operation and interaction of the parts which make up the program:
+
+![](https://github.com/nat-20/GITA-P4/blob/main/images/P4ProgramArchitecture.png)
+
+The second task is to modify the file "main.p4" and the instructions can be found in the file with the comment code _”TO DO”_. The objective is to emit an ipv4 packet by modifying the identification of the packet headers in the Deparser section of the P4 program.
